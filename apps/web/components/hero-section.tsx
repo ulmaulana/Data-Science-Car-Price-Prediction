@@ -19,9 +19,9 @@ export function HeroSection({ metadata }: HeroSectionProps) {
       <div className="absolute right-[-12%] top-16 hidden h-[360px] w-[760px] -skew-x-12 border border-primary/30 bg-[linear-gradient(135deg,rgba(218,41,28,0.18),rgba(255,255,255,0.04)_35%,transparent_35%)] lg:block" />
       <div className="container-shell relative grid min-h-[620px] items-center gap-12 py-20 lg:grid-cols-[1.05fr_0.95fr] lg:py-28">
         <div>
-          <p className="section-label">Data Science Final Project</p>
+          <p className="section-label">Car Value Intelligence</p>
           <h1 className="mt-5 max-w-3xl text-5xl font-medium leading-[1.05] tracking-normal text-white md:text-7xl">
-            Car Price Prediction System
+            Car Value Intelligence
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-8 text-body md:text-lg">
             Prediksi harga mobil berbasis Linear Regression dan rekomendasi spesifikasi berdasarkan data

@@ -1,10 +1,10 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import {
   Bar,
   BarChart,
   CartesianGrid,
-  ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
@@ -17,11 +17,27 @@ type TopSalesChartProps = {
 };
 
 export function TopSalesChart({ cars }: TopSalesChartProps) {
+  const chartContainerRef = useRef<HTMLDivElement>(null);
+  const [chartWidth, setChartWidth] = useState(0);
   const chartData = cars.map((car, index) => ({
     name: `${index + 1}. ${car.Model}`,
     sales: car.Sales_in_thousands * 1000,
     price: car.Price_in_thousands,
   }));
+
+  useEffect(() => {
+    const element = chartContainerRef.current;
+    if (!element) return;
+
+    const observer = new ResizeObserver(([entry]) => {
+      const nextWidth = Math.floor(entry?.contentRect.width ?? 0);
+      if (nextWidth > 0) setChartWidth(nextWidth);
+    });
+
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <div className="sharp-panel p-5 md:p-8">
@@ -35,12 +51,12 @@ export function TopSalesChart({ cars }: TopSalesChartProps) {
           spesifikasi utama.
         </p>
       </div>
-      <div className="h-[360px] w-full">
-        <ResponsiveContainer width="100%" height="100%" minWidth={1} minHeight={1}>
-          <BarChart data={chartData} margin={{ top: 10, right: 12, left: 0, bottom: 70 }}>
+      <div ref={chartContainerRef} className="h-[360px] w-full min-w-0">
+        {chartWidth > 0 ? (
+          <BarChart width={chartWidth} height={360} data={chartData} margin={{ top: 10, right: 12, left: 0, bottom: 70 }}>
             <CartesianGrid stroke="#3a3a3a" vertical={false} />
             <XAxis dataKey="name" interval={0} angle={-35} textAnchor="end" height={82} tick={{ fontSize: 12 }} />
-              <YAxis tickFormatter={(value) => formatUnitsFromThousands(Number(value) / 1000)} width={74} />
+            <YAxis tickFormatter={(value) => formatUnitsFromThousands(Number(value) / 1000)} width={74} />
             <Tooltip
               cursor={{ fill: "rgba(218,41,28,0.12)" }}
               contentStyle={{ background: "#181818", border: "1px solid #3a3a3a", color: "#ffffff" }}
@@ -52,7 +68,9 @@ export function TopSalesChart({ cars }: TopSalesChartProps) {
             />
             <Bar dataKey="sales" fill="#da291c" radius={0} />
           </BarChart>
-        </ResponsiveContainer>
+        ) : (
+          <div className="h-full w-full border border-hairline bg-canvas" />
+        )}
       </div>
     </div>
   );

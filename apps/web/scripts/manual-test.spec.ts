@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("homepage sections and prediction flow work", async ({ page }) => {
   await page.goto(process.env.PLAYWRIGHT_BASE_URL ?? "http://127.0.0.1:3000");
 
-  await expect(page.getByRole("heading", { name: "Car Price Prediction System" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Car Value Intelligence" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Input spesifikasi mobil" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Spesifikasi yang sedang laku di pasar" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "10 mobil dengan penjualan tertinggi" })).toBeVisible();

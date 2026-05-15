@@ -1,10 +1,25 @@
+import Image from "next/image";
+
 export function AppHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-hairline bg-canvas/92 backdrop-blur">
       <div className="container-shell flex h-16 items-center justify-between md:h-[72px]">
-        <a href="#" className="flex items-center gap-3 font-semibold tracking-wide">
-          <span className="h-3 w-3 bg-primary" aria-hidden="true" />
-          <span>AutoPrice AI</span>
+        <a
+          href="#"
+          aria-label="Car Value Intelligence home"
+          className="group inline-flex items-center gap-3 transition"
+        >
+          <span className="inline-flex h-11 w-11 items-center justify-center border border-hairline bg-canvasDeep transition group-hover:border-primary/70">
+            <Image
+              src="/logo/logo-mark.png"
+              alt=""
+              width={40}
+              height={40}
+              priority
+              className="h-9 w-9 transition-transform duration-300 group-hover:scale-105 md:h-10 md:w-10"
+            />
+          </span>
+          <span className="text-sm font-semibold tracking-wide text-white md:text-base">Car Value Intelligence</span>
         </a>
         <nav className="hidden items-center gap-8 text-[13px] font-semibold uppercase tracking-[0.065em] text-body md:flex">
           <a className="transition hover:text-white" href="#predict">

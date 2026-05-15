@@ -1,5 +1,5 @@
 {
-  "project_name": "Car Price Prediction System",
+  "project_name": "Car Value Intelligence",
   "model_name": "Linear Regression",
   "target": "Price_in_thousands",
   "target_unit": "thousand_usd",

@@ -8,8 +8,13 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "AutoPrice AI | Car Price Prediction System",
+  title: "Car Value Intelligence",
   description: "Prediksi harga mobil dan rekomendasi spesifikasi berdasarkan data penjualan mobil.",
+  icons: {
+    icon: "/favicon/favicon.png",
+    shortcut: "/favicon/favicon.png",
+    apple: "/favicon/favicon.png",
+  },
 };
 
 export default function RootLayout({

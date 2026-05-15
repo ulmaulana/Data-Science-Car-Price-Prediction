@@ -46,6 +46,20 @@ export function PredictionResult({ result, fallbackInput }: PredictionResultProp
           ? `Calculated with ${result.model.name}. RMSE ${result.model.rmse.toExponential(3)}, R2 ${result.model.r2_score}.`
           : "Isi semua variabel spesifikasi untuk mendapatkan estimasi harga."}
       </p>
+
+      <div className="mt-6 border border-hairline bg-canvas p-4">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-primary">Sistem ini dibuat oleh</p>
+        <div className="mt-3 grid gap-2 text-sm">
+          <div className="flex items-center justify-between gap-4">
+            <span className="text-muted">Nama</span>
+            <span className="text-right font-semibold text-white">Maulana Yusup Sutendi</span>
+          </div>
+          <div className="flex items-center justify-between gap-4">
+            <span className="text-muted">NPM</span>
+            <span className="text-right font-semibold text-white numeric-tabular">237006154</span>
+          </div>
+        </div>
+      </div>
     </aside>
   );
 }
