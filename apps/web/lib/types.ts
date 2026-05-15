@@ -62,6 +62,7 @@ export type PredictionInput = Record<string, string | number>;
 export type PredictionResponse = {
   success: boolean;
   prediction: number;
+  raw_prediction?: number;
   prediction_label: string;
   unit: string;
   input: PredictionInput;

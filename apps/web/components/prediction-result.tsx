@@ -21,6 +21,12 @@ export function PredictionResult({ result, fallbackInput }: PredictionResultProp
             ? `Predicted Price_in_thousands: ${result.prediction.toFixed(4)}`
             : "Hasil prediksi akan muncul setelah form dikirim."}
         </p>
+        {result?.raw_prediction !== undefined && result.raw_prediction < 0 ? (
+          <p className="mt-3 text-sm leading-6 text-warning">
+            Raw output model bernilai {result.raw_prediction.toFixed(4)}. Karena harga tidak mungkin negatif,
+            estimasi ditampilkan sebagai $0.
+          </p>
+        ) : null}
       </div>
 
       <div className="mt-8">

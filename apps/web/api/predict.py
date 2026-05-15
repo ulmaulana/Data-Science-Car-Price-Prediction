@@ -125,11 +125,13 @@ def predict_price(payload: dict[str, Any]) -> dict[str, Any]:
     cleaned = validate_payload(payload)
     frame = pd.DataFrame([{feature: cleaned[feature] for feature in feature_order}], columns=feature_order)
     model = load_model()
-    prediction = float(model.predict(frame)[0])
+    raw_prediction = float(model.predict(frame)[0])
+    prediction = max(raw_prediction, 0.0)
 
     return {
         "success": True,
         "prediction": prediction,
+        "raw_prediction": raw_prediction,
         "prediction_label": format_prediction_label(prediction),
         "unit": metadata.get("target_unit", "thousand_usd"),
         "input": cleaned,
