@@ -1,0 +1,12 @@
+{
+  "name": "sales-car-price-prediction",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.19.0",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck",
+    "build": "pnpm --filter web build"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "numeric": {
+    "Engine_size": {
+      "min": 1.0,
+      "max": 8.0,
+      "default": 2.9799999999999995,
+      "median": 3.0
+    },
+    "Horsepower": {
+      "min": 55.0,
+      "max": 450.0,
+      "default": 156.5,
+      "median": 175.0
+    },
+    "Wheelbase": {
+      "min": 92.6,
+      "max": 138.7,
+      "default": 114.63999999999999,
+      "median": 107.0
+    },
+    "Width": {
+      "min": 62.6,
+      "max": 79.9,
+      "default": 72.22,
+      "median": 70.5
+    },
+    "Length": {
+      "min": 149.4,
+      "max": 224.5,
+      "default": 195.11999999999998,
+      "median": 187.8
+    },
+    "Curb_weight": {
+      "min": 1.895,
+      "max": 5.572,
+      "default": 3.3406999999999996,
+      "median": 3.341
+    },
+    "Fuel_capacity": {
+      "min": 10.3,
+      "max": 32.0,
+      "default": 18.88,
+      "median": 17.2
+    },
+    "Fuel_efficiency": {
+      "min": 15.0,
+      "max": 45.0,
+      "default": 24.1,
+      "median": 24.0
+    },
+    "Power_perf_factor": {
+      "min": 23.27627233,
+      "max": 188.144323,
+      "default": 63.30075989699999,
+      "median": 72.03091719
+    }
+  },
+  "categorical": {
+    "Manufacturer": {
+      "options": [
+        "Acura",
+        "Audi",
+        "BMW",
+        "Buick",
+        "Cadillac",
+        "Chevrolet",
+        "Chrysler",
+        "Dodge",
+        "Ford",
+        "Honda",
+        "Hyundai",
+        "Infiniti",
+        "Jaguar",
+        "Jeep",
+        "Lexus",
+        "Lincoln",
+        "Mercedes-B",
+        "Mercury",
+        "Mitsubishi",
+        "Nissan",
+        "Oldsmobile",
+        "Plymouth",
+        "Pontiac",
+        "Porsche",
+        "Saab",
+        "Saturn",
+        "Subaru",
+        "Toyota",
+        "Volkswagen",
+        "Volvo"
+      ],
+      "default": "Ford"
+    },
+    "Vehicle_type": {
+      "options": [
+        "Car",
+        "Passenger"
+      ],
+      "default": "Car"
+    }
+  }
+}

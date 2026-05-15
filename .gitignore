@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Next.js / Vercel outputs
+.next/
+out/
+.vercel/
+
+# Build and cache files
+dist/
+build/
+*.tsbuildinfo
+.eslintcache
+.cache/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Logs generated during local development
+*.log
+next-dev*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Python local files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Playwright test output
+playwright-report/
+test-results/
+
+# Temporary screenshots/videos from manual UI testing
+manual-*.png
+manual-*.jpg
+manual-*.jpeg
+manual-*.webp
+manual-*.mp4
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Raw dataset is used in Colab, not required by the deployed web app.
+Car_sales.xls
+Car_sales.xlsx
+
+# temp docs
+AGENTS.MD
+docs

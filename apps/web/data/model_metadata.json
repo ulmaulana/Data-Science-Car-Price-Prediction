@@ -1,0 +1,42 @@
+{
+  "project_name": "Car Price Prediction System",
+  "model_name": "Linear Regression",
+  "target": "Price_in_thousands",
+  "target_unit": "thousand_usd",
+  "features": [
+    "Manufacturer",
+    "Vehicle_type",
+    "Engine_size",
+    "Horsepower",
+    "Wheelbase",
+    "Width",
+    "Length",
+    "Curb_weight",
+    "Fuel_capacity",
+    "Fuel_efficiency",
+    "Power_perf_factor"
+  ],
+  "numeric_features": [
+    "Engine_size",
+    "Horsepower",
+    "Wheelbase",
+    "Width",
+    "Length",
+    "Curb_weight",
+    "Fuel_capacity",
+    "Fuel_efficiency",
+    "Power_perf_factor"
+  ],
+  "categorical_features": [
+    "Manufacturer",
+    "Vehicle_type"
+  ],
+  "rmse": 3.904802887239747e-08,
+  "r2_score": 1.0,
+  "train_size": 124,
+  "test_size": 31,
+  "train_test_split": "80:20",
+  "random_state": 42,
+  "dataset_path": "/content/Car_sales.xls",
+  "exported_at": "2026-05-14T19:55:14"
+}

@@ -1,0 +1,18 @@
+{
+  "basis": "Top 10 cars by Sales_in_thousands",
+  "predicted_price_in_thousands": 18.589300000858522,
+  "predicted_price_usd": 18589.300000858522,
+  "recommended_specs": {
+    "Manufacturer": "Ford",
+    "Vehicle_type": "Car",
+    "Engine_size": 2.9799999999999995,
+    "Horsepower": 156.5,
+    "Wheelbase": 114.63999999999999,
+    "Width": 72.22,
+    "Length": 195.11999999999998,
+    "Curb_weight": 3.3406999999999996,
+    "Fuel_capacity": 18.88,
+    "Fuel_efficiency": 24.1,
+    "Power_perf_factor": 63.30075989699999
+  }
+}
